@@ -76,7 +76,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             setTimeout(() => {
                 btnText.textContent = 'INQUIRY SENT';
-                btn.style.background = 'var(--gold)';
+                btn.style.background = 'var(--red)';
                 btn.style.color = 'var(--dark)';
                 form.reset();
                 
